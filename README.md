@@ -172,7 +172,7 @@ Tobii SDK ──gaze point──▶ GazeMouseController ──▶ GazeClickContr
   author = {Chen, Zhuoya},
   year   = {2026},
   note   = {Undergraduate thesis, China Agricultural University},
-  url    = {https://github.com/TODO/eye-controlled-fetching-system}
+  url    = {https://github.com/Zoya2401/eye-controlled-fetching-system}
 }
 ```
 
