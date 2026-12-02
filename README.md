@@ -53,7 +53,7 @@
 
 | 自主移动 | 目标选择与抓取 | 参数与状态 |
 |---|---|---|
-| <img src="docs/figures/prototype-scene-1.png" width="300"> | <img src="docs/figures/prototype-scene-2.png" width="300"> | <img src="docs/figures/render-detail.png" width="300"> |
+| <img src="docs/figures/prototype-scene-1.png" width="300"> | <img src="docs/figures/gaze-highlight.png" width="300"> | <img src="docs/figures/render-detail.png" width="300"> |
 
 ---
 
