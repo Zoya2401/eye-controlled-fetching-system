@@ -51,9 +51,17 @@
 
 ## 界面 / Interface
 
-| 自主移动 | 目标选择与抓取 | 参数与状态 |
-|---|---|---|
-| <img src="docs/figures/prototype-scene-1.png" width="300"> | <img src="docs/figures/prototype-scene-2.png" width="300"> | <img src="docs/figures/render-detail.png" width="300"> |
+<div align="center">
+<img src="docs/figures/gaze-highlight.png" alt="Gaze hover triggers a highlight outline on the target book" width="640">
+<br><sub>视线悬浮在书本上即触发高亮描边；驻留确认后才进入抓取</sub>
+</div>
+
+## 实物原型 / Physical prototype
+
+<div align="center">
+<img src="docs/figures/physical-prototype.jpg" alt="Physical prototype — wheeled base with ultrasonic ranging, servo and control board" width="560">
+<br><sub>底盘实物：轮组驱动 + 超声波测距 + 舵机 + 主控板，用于验证移动与避障逻辑</sub>
+</div>
 
 ---
 
