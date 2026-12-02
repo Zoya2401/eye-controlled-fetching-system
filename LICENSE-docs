@@ -1,0 +1,29 @@
+文档与图像许可 / License for documentation and images
+====================================================
+
+适用范围 / Applies to:
+  - docs/            （交互设计、系统架构、用户研究、运行说明及其图像）
+  - media/           （演示 GIF、封面帧）
+  - hardware/        （底盘 CAD，STEP 文件）
+
+许可 / License: Creative Commons Attribution-NonCommercial 4.0
+              International (CC BY-NC 4.0)
+
+你可以自由地 / You are free to:
+  - 共享 Share — 以任何媒介或格式复制、发行本作品
+  - 演绎 Adapt — 修改、转换、以本作品为基础进行创作（用于非商业目的）
+
+但须遵守以下条款 / Under the following terms:
+  - 署名 Attribution — 必须给出适当的署名（作者：陈卓雅 Chen Zhuoya，
+    项目：Eye-Controlled Mobile Fetching System），提供许可协议链接，
+    并标明是否作出了修改。
+  - 非商业性使用 NonCommercial — 不得将本作品用于商业目的。
+
+  - 无附加限制 No additional restrictions — 不得适用法律术语或技术措施
+    从而在法律上限制他人做许可协议允许的事情。
+
+完整协议全文 / Full text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+说明 / Note:
+  unity/Scripts/ 下的代码采用 MIT 许可，见仓库根目录 LICENSE。
+  Code under unity/Scripts/ is licensed under the MIT License (see ./LICENSE).
